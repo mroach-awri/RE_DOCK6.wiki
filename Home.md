@@ -1,6 +1,8 @@
 # RE_DOCK6 Usage:
 
-`re_dock6.pl  -r  <receptor.mol2>  -b  <receptor_box.pdb>  -l  <ligand(s).mol2(.gz)>  [other options]`  
+```
+re_dock6.pl  -r  <receptor.mol2>  -b  <receptor_box.pdb>  -l  <ligand(s).mol2(.gz)>  [other options]
+```
  
 
 ### REQUIRED PARAMETERS:
